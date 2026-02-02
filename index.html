@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Learning Academy - Learn Anytime, Learn Anywhere</title>
+    <meta name="description" content="Smart Learning Academy - Professional online education platform for school students. Access courses, video lectures, notes, and online tests.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Smart Learning Academy</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#videos" class="nav-link">Video Lectures</a></li>
+                <li><a href="#notes" class="nav-link">Notes & Downloads</a></li>
+                <li><a href="#tests" class="nav-link">Online Tests</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="floating-icons">
+            <div class="floating-icon" style="--delay: 0s; --x: 10%; --y: 20%;">📚</div>
+            <div class="floating-icon" style="--delay: 1s; --x: 85%; --y: 15%;">✏️</div>
+            <div class="floating-icon" style="--delay: 2s; --x: 15%; --y: 70%;">💻</div>
+            <div class="floating-icon" style="--delay: 1.5s; --x: 80%; --y: 75%;">🎓</div>
+            <div class="floating-icon" style="--delay: 0.5s; --x: 50%; --y: 10%;">📖</div>
+            <div class="floating-icon" style="--delay: 2.5s; --x: 90%; --y: 50%;">🖊️</div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-line">Learn Anytime,</span>
+                    <span class="hero-line">Learn Anywhere</span>
+                </h1>
+                <p class="hero-subtitle">Empowering students with quality education accessible from anywhere, anytime. Join thousands of students achieving their academic goals.</p>
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary">Join Now</a>
+                    <a href="#courses" class="btn btn-secondary">View Courses</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,122.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section courses-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Courses</h2>
+                <p class="section-subtitle">Explore our comprehensive range of courses designed for every student</p>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="course-card" data-animate="fade-up">
+                    <div class="course-icon">📐</div>
+                    <h3 class="course-title">Mathematics</h3>
+                    <p class="course-description">Master algebra, geometry, trigonometry, and calculus with our expert teachers</p>
+                    <ul class="course-features">
+                        <li>✓ 50+ Video Lessons</li>
+                        <li>✓ Practice Problems</li>
+                        <li>✓ Mock Tests</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+
+                <div class="course-card" data-animate="fade-up" style="animation-delay: 0.1s;">
+                    <div class="course-icon">🔬</div>
+                    <h3 class="course-title">Science</h3>
+                    <p class="course-description">Explore Physics, Chemistry, and Biology with interactive lessons and experiments</p>
+                    <ul class="course-features">
+                        <li>✓ 60+ Video Lessons</li>
+                        <li>✓ Virtual Labs</li>
+                        <li>✓ Quizzes</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+
+                <div class="course-card" data-animate="fade-up" style="animation-delay: 0.2s;">
+                    <div class="course-icon">📖</div>
+                    <h3 class="course-title">English</h3>
+                    <p class="course-description">Improve grammar, vocabulary, literature, and writing skills comprehensively</p>
+                    <ul class="course-features">
+                        <li>✓ 40+ Video Lessons</li>
+                        <li>✓ Writing Practice</li>
+                        <li>✓ Reading Materials</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+
+                <div class="course-card" data-animate="fade-up" style="animation-delay: 0.3s;">
+                    <div class="course-icon">🌍</div>
+                    <h3 class="course-title">Social Studies</h3>
+                    <p class="course-description">Learn History, Geography, Civics, and Economics with engaging content</p>
+                    <ul class="course-features">
+                        <li>✓ 45+ Video Lessons</li>
+                        <li>✓ Interactive Maps</li>
+                        <li>✓ Assignments</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+
+                <div class="course-card" data-animate="fade-up" style="animation-delay: 0.4s;">
+                    <div class="course-icon">💻</div>
+                    <h3 class="course-title">Computer Science</h3>
+                    <p class="course-description">Learn programming, web development, and computer fundamentals</p>
+                    <ul class="course-features">
+                        <li>✓ 35+ Video Lessons</li>
+                        <li>✓ Coding Practice</li>
+                        <li>✓ Projects</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+
+                <div class="course-card" data-animate="fade-up" style="animation-delay: 0.5s;">
+                    <div class="course-icon">🎨</div>
+                    <h3 class="course-title">Arts & Creativity</h3>
+                    <p class="course-description">Explore drawing, painting, music, and creative expression</p>
+                    <ul class="course-features">
+                        <li>✓ 30+ Video Lessons</li>
+                        <li>✓ Creative Projects</li>
+                        <li>✓ Portfolio Building</li>
+                    </ul>
+                    <a href="#videos" class="course-btn">Start Learning</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Lectures Section -->
+    <section id="videos" class="section video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Video Lectures</h2>
+                <p class="section-subtitle">High-quality video lessons from expert teachers</p>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-card" data-animate="fade-in">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">12:45</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Introduction to Algebra</h3>
+                        <p class="video-meta">Mathematics • Class 9</p>
+                        <p class="video-description">Learn the fundamentals of algebraic expressions and equations</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-animate="fade-in" style="animation-delay: 0.1s;">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">15:30</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Newton's Laws of Motion</h3>
+                        <p class="video-meta">Physics • Class 9</p>
+                        <p class="video-description">Understanding the three fundamental laws of motion</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-animate="fade-in" style="animation-delay: 0.2s;">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">10:20</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Periodic Table Basics</h3>
+                        <p class="video-meta">Chemistry • Class 9</p>
+                        <p class="video-description">Explore the organization of chemical elements</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-animate="fade-in" style="animation-delay: 0.3s;">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">18:15</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Cell Structure & Function</h3>
+                        <p class="video-meta">Biology • Class 9</p>
+                        <p class="video-description">Detailed study of plant and animal cells</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-animate="fade-in" style="animation-delay: 0.4s;">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">14:00</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Grammar Essentials</h3>
+                        <p class="video-meta">English • Class 9</p>
+                        <p class="video-description">Master parts of speech and sentence structure</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-animate="fade-in" style="animation-delay: 0.5s;">
+                    <div class="video-thumbnail">
+                        <div class="video-play-btn">▶</div>
+                        <div class="video-duration">16:45</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">World War II History</h3>
+                        <p class="video-meta">History • Class 9</p>
+                        <p class="video-description">Comprehensive overview of the Second World War</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notes & Downloads Section -->
+    <section id="notes" class="section notes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notes & Downloads</h2>
+                <p class="section-subtitle">Download comprehensive study materials and notes</p>
+            </div>
+
+            <div class="notes-grid">
+                <div class="note-card" data-animate="slide-in-left">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">Algebra Chapter Notes</h3>
+                        <p class="note-meta">Mathematics • PDF • 2.5 MB</p>
+                        <p class="note-description">Complete chapter notes with solved examples and practice problems</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card" data-animate="slide-in-left" style="animation-delay: 0.1s;">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">Physics Formula Sheet</h3>
+                        <p class="note-meta">Physics • PDF • 1.8 MB</p>
+                        <p class="note-description">All important formulas and concepts in one place</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card" data-animate="slide-in-left" style="animation-delay: 0.2s;">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">Chemistry Reactions Guide</h3>
+                        <p class="note-meta">Chemistry • PDF • 3.2 MB</p>
+                        <p class="note-description">Comprehensive guide to chemical reactions and equations</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card" data-animate="slide-in-left" style="animation-delay: 0.3s;">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">Biology Diagrams</h3>
+                        <p class="note-meta">Biology • PDF • 4.1 MB</p>
+                        <p class="note-description">Labeled diagrams for all important biological systems</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card" data-animate="slide-in-left" style="animation-delay: 0.4s;">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">English Literature Summary</h3>
+                        <p class="note-meta">English • PDF • 2.0 MB</p>
+                        <p class="note-description">Chapter summaries and character analysis</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card" data-animate="slide-in-left" style="animation-delay: 0.5s;">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3 class="note-title">History Timeline</h3>
+                        <p class="note-meta">History • PDF • 1.5 MB</p>
+                        <p class="note-description">Important dates and events in chronological order</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Tests Section -->
+    <section id="tests" class="section tests-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Online Tests</h2>
+                <p class="section-subtitle">Test your knowledge with our interactive quizzes</p>
+            </div>
+
+            <div class="tests-grid">
+                <div class="test-card" data-animate="zoom-in">
+                    <div class="test-header">
+                        <div class="test-badge">Mathematics</div>
+                        <div class="test-difficulty easy">Easy</div>
+                    </div>
+                    <h3 class="test-title">Algebra Basics Quiz</h3>
+                    <div class="test-stats">
+                        <div class="test-stat">
+                            <span class="stat-icon">❓</span>
+                            <span class="stat-text">20 Questions</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">⏱️</span>
+                            <span class="stat-text">30 Minutes</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">🏆</span>
+                            <span class="stat-text">100 Points</span>
+                        </div>
+                    </div>
+                    <button class="test-btn">Start Test</button>
+                </div>
+
+                <div class="test-card" data-animate="zoom-in" style="animation-delay: 0.1s;">
+                    <div class="test-header">
+                        <div class="test-badge">Physics</div>
+                        <div class="test-difficulty medium">Medium</div>
+                    </div>
+                    <h3 class="test-title">Motion & Force Test</h3>
+                    <div class="test-stats">
+                        <div class="test-stat">
+                            <span class="stat-icon">❓</span>
+                            <span class="stat-text">25 Questions</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">⏱️</span>
+                            <span class="stat-text">40 Minutes</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">🏆</span>
+                            <span class="stat-text">125 Points</span>
+                        </div>
+                    </div>
+                    <button class="test-btn">Start Test</button>
+                </div>
+
+                <div class="test-card" data-animate="zoom-in" style="animation-delay: 0.2s;">
+                    <div class="test-header">
+                        <div class="test-badge">Chemistry</div>
+                        <div class="test-difficulty medium">Medium</div>
+                    </div>
+                    <h3 class="test-title">Chemical Reactions Quiz</h3>
+                    <div class="test-stats">
+                        <div class="test-stat">
+                            <span class="stat-icon">❓</span>
+                            <span class="stat-text">30 Questions</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">⏱️</span>
+                            <span class="stat-text">45 Minutes</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">🏆</span>
+                            <span class="stat-text">150 Points</span>
+                        </div>
+                    </div>
+                    <button class="test-btn">Start Test</button>
+                </div>
+
+                <div class="test-card" data-animate="zoom-in" style="animation-delay: 0.3s;">
+                    <div class="test-header">
+                        <div class="test-badge">Biology</div>
+                        <div class="test-difficulty hard">Hard</div>
+                    </div>
+                    <h3 class="test-title">Cell Biology Challenge</h3>
+                    <div class="test-stats">
+                        <div class="test-stat">
+                            <span class="stat-icon">❓</span>
+                            <span class="stat-text">35 Questions</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">⏱️</span>
+                            <span class="stat-text">50 Minutes</span>
+                        </div>
+                        <div class="test-stat">
+                            <span class="stat-icon">🏆</span>
+                            <span class="stat-text">175 Points</span>
+                        </div>
+                    </div>
+                    <button class="test-btn">Start Test</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">Meet our dedicated team of expert educators</p>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card" data-animate="fade-up">
+                    <div class="mv-icon">🎯</div>
+                    <h3 class="mv-title">Our Mission</h3>
+                    <p class="mv-text">To provide accessible, high-quality education to every student, empowering them to achieve their full potential through innovative online learning.</p>
+                </div>
+                <div class="mission-card" data-animate="fade-up" style="animation-delay: 0.2s;">
+                    <div class="mv-icon">👁️</div>
+                    <h3 class="mv-title">Our Vision</h3>
+                    <p class="mv-text">To become the leading online education platform that transforms learning experiences and creates a brighter future for students worldwide.</p>
+                </div>
+            </div>
+
+            <div class="teachers-grid">
+                <div class="teacher-card" data-animate="slide-up">
+                    <div class="teacher-avatar">👨‍🏫</div>
+                    <h3 class="teacher-name">Dr. Rajesh Kumar</h3>
+                    <p class="teacher-subject">Mathematics Expert</p>
+                    <p class="teacher-bio">15+ years of teaching experience. Specialized in making complex concepts simple and engaging.</p>
+                    <div class="teacher-stats">
+                        <span>⭐ 4.9/5</span>
+                        <span>👥 5000+ Students</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-animate="slide-up" style="animation-delay: 0.1s;">
+                    <div class="teacher-avatar">👩‍🏫</div>
+                    <h3 class="teacher-name">Prof. Priya Sharma</h3>
+                    <p class="teacher-subject">Science Specialist</p>
+                    <p class="teacher-bio">12+ years experience in Physics, Chemistry, and Biology. Passionate about experimental learning.</p>
+                    <div class="teacher-stats">
+                        <span>⭐ 4.8/5</span>
+                        <span>👥 4500+ Students</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-animate="slide-up" style="animation-delay: 0.2s;">
+                    <div class="teacher-avatar">👨‍🏫</div>
+                    <h3 class="teacher-name">Mr. Amit Verma</h3>
+                    <p class="teacher-subject">English Literature</p>
+                    <p class="teacher-bio">10+ years of experience. Expert in grammar, creative writing, and literature analysis.</p>
+                    <div class="teacher-stats">
+                        <span>⭐ 4.9/5</span>
+                        <span>👥 3800+ Students</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-animate="slide-up" style="animation-delay: 0.3s;">
+                    <div class="teacher-avatar">👩‍🏫</div>
+                    <h3 class="teacher-name">Ms. Sneha Patel</h3>
+                    <p class="teacher-subject">Social Studies</p>
+                    <p class="teacher-bio">8+ years teaching History and Geography. Makes learning interactive and memorable.</p>
+                    <div class="teacher-stats">
+                        <span>⭐ 4.7/5</span>
+                        <span>👥 3200+ Students</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with us for any queries or support</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info" data-animate="fade-right">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📧</div>
+                        <h3 class="contact-info-title">Email Us</h3>
+                        <p class="contact-info-text">info@smartlearningacademy.com</p>
+                        <p class="contact-info-text">support@smartlearningacademy.com</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📱</div>
+                        <h3 class="contact-info-title">Call Us</h3>
+                        <p class="contact-info-text">+91 98765 43210</p>
+                        <p class="contact-info-text">Mon - Sat: 9 AM - 6 PM</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📍</div>
+                        <h3 class="contact-info-title">Visit Us</h3>
+                        <p class="contact-info-text">123 Education Street</p>
+                        <p class="contact-info-text">Mumbai, Maharashtra 400001</p>
+                    </div>
+
+                    <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+                        <span class="whatsapp-icon">💬</span>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="contact-form-wrapper" data-animate="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="course">Course Inquiry</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="admission">Admission Query</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Smart Learning Academy</h3>
+                    <p class="footer-text">Empowering students with quality education accessible from anywhere, anytime.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">▶️</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#videos">Video Lectures</a></li>
+                        <li><a href="#tests">Online Tests</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#notes">Study Notes</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-text">Subscribe to get updates on new courses and materials</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Smart Learning Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
